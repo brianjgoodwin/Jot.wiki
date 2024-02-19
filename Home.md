@@ -1,10 +1,10 @@
 Table of Contents
 
-Getting Started
-Features Overview
-Feedback and Support
-Privacy
-Getting Started
+[Getting Started](Getting Started)
+[](Features Overview)
+[](Feedback and Support)
+[](Privacy)
+[](Getting Started)
 
 Welcome to [App Name], a versatile text editor designed with simplicity and efficiency in mind. To get started, simply launch the application and a new document will open for you to begin typing. Our intuitive interface ensures that you can focus on your writing without distraction. To save your document, click on the "File" menu and select "Save," or use the shortcut ⌘S. Open existing documents by selecting "Open" from the "File" menu or pressing ⌘O.
 
