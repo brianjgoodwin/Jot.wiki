@@ -33,7 +33,3 @@ Have questions or feedback? Find out how to get support and contribute feedback 
 
 ### [Privacy](https://github.com/brianjgoodwin/Jot/wiki/Privacy)
 Read about Jot's commitment to your privacy, outlining what data is collected and how it is used.
-
----
-
-Keep your writing and development efficient and effective with Jot - Your go-to text editor!
