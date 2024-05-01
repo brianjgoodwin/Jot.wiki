@@ -2,7 +2,7 @@
 
 ### Quick Start Guide
 Quickly get started with Jot by:
-1. **Installing the App:** Download and install from [App Store](https://apps.apple.com/us/app/jot-text-editor/).
+1. **Installing the App:** Download and install from [App Store](https://apps.apple.com/us/app/jot-text-editor/id6473802963?mt=12/).
 2. **Creating Your First Document:** Open Jot and use `File > New` to start your first document.
 3. **Choose a Mode:** Select between Markdown or Plain Text mode from the toolbar to best suit your writing style.
 
