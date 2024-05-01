@@ -1,9 +1,9 @@
 # Welcome to Jot - Text Editor Wiki
 
 ### Quick Start Guide
-Quickly get started with Jot by:
+Quickly get started with **Jot - Text Editor** by:
 1. **Installing the App:** Download and install from [App Store](https://apps.apple.com/us/app/jot-text-editor/id6473802963?mt=12/).
-2. **Creating Your First Document:** Open Jot and use `File > New` to start your first document.
+2. **Creating Your First Document:** Open **Jot - Text Editor** and use `File > New` to start your first document.
 3. **Choose a Mode:** Select between Markdown or Plain Text mode from the toolbar to best suit your writing style.
 
 ### Feature Highlights
@@ -14,7 +14,7 @@ Quickly get started with Jot by:
 - **Version 1.0.3 Released:** Bug fixes and improvements. Fixed a bug with Markdown syntax styling.
 
 ### Coming Soon
-- **Line Numbers:** Soon, you'll be able to toggle line numbers for your documents.
+- **Line Numbers:** Adding support for toggling visible line numbers for your documents.
 - **HTML and CSS syntax highlighting:** Adding support syntax highlighting for HTML and CSS.
 
 ## Detailed Guides
