@@ -14,7 +14,7 @@ Quickly get started with Jot by:
 - **Version 1.0.3 Released:** Bug fixes and improvements. Fixed a bug with Markdown syntax styling.
 
 ### Coming Soon
-- **Line Numbers:** Soon, you'll be able to toggline line numbers for your documents.
+- **Line Numbers:** Soon, you'll be able to toggle line numbers for your documents.
 - **HTML and CSS syntax highlighting:** Adding support syntax highlighting for HTML and CSS.
 
 ## Detailed Guides
