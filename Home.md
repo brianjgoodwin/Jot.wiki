@@ -11,7 +11,7 @@ Quickly get started with Jot by:
 - **Markdown Preview:** Instantly preview your markdown syntax.
 
 ### Latest Updates
-- **Version 1.0.3 Released:** Bug fixes and improvements. Fixed a bug with Markdown syntax styling**.
+- **Version 1.0.3 Released:** Bug fixes and improvements. Fixed a bug with Markdown syntax styling.
 
 ### Coming Soon
 - **Line Numbers:** Soon, you'll be able to toggline line numbers for your documents.
